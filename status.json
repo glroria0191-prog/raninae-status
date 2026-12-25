@@ -1,164 +1,154 @@
 {
- "at": "2026-12-22T08:08Z",
+ "at": "2026-12-25T05:19Z",
  "factory": {
   "state": "idle"
  },
- "stock": 31,
+ "stock": 29,
  "next": [
-  {
-   "date": "2026-12-23",
-   "time": "16:00",
-   "title": "어디 묻었더라?"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "16:00",
-   "title": "나 트리 할래!"
-  },
   {
    "date": "2026-12-25",
    "time": "16:00",
-   "title": "트리 나와라, 뚝딱!"
-  },
-  {
-   "date": "2026-12-26",
-   "time": "08:00",
-   "title": "하품 한 번 했을 뿐인데"
+   "title": "깨비의 트리 나와라, 뚝딱! | Kkaebi: Tree, Appear!"
   },
   {
    "date": "2026-12-26",
    "time": "16:00",
-   "title": "까치밥은 누구 거?"
-  },
-  {
-   "date": "2026-12-27",
-   "time": "08:00",
-   "title": "누가 더 빵빵해?"
+   "title": "라니와 까치밥, 누구 거? | Rani vs. the Last Persimmon"
   },
   {
    "date": "2026-12-27",
    "time": "16:00",
-   "title": "햇볕 쟁탈전"
-  },
-  {
-   "date": "2026-12-28",
-   "time": "08:00",
-   "title": "착지는 완벽했다"
+   "title": "송이와 라니의 햇볕 쟁탈전 | Songi & Rani Want the Sun"
   },
   {
    "date": "2026-12-28",
    "time": "16:00",
-   "title": "마지막 밤송이"
-  },
-  {
-   "date": "2026-12-29",
-   "time": "08:00",
-   "title": "따뜻하게 해 달랬더니"
+   "title": "도톨과 마지막 밤송이 | Dotol vs. the Last Chestnut"
   },
   {
    "date": "2026-12-29",
    "time": "16:00",
-   "title": "엥? 참새 맞아?"
-  },
-  {
-   "date": "2026-12-30",
-   "time": "08:00",
-   "title": "따뜻해 보였는데"
+   "title": "라니야, 참새 맞아? | Rani, Is That a Sparrow?"
   },
   {
    "date": "2026-12-30",
    "time": "16:00",
-   "title": "에취! 하면 데굴"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "08:00",
-   "title": "꼬리 이불이 날아갔다"
+   "title": "송이가 에취! 하면 데굴 | Songi Sneezes, Songi Rolls"
   },
   {
    "date": "2026-12-31",
    "time": "16:00",
-   "title": "첫 해, 꽤액!"
-  },
-  {
-   "date": "2027-01-01",
-   "time": "08:00",
-   "title": "막내만 한 박자 늦어"
+   "title": "라니의 첫 해, 꽤액! | Rani's First Sunrise, KWAEK!"
   },
   {
    "date": "2027-01-01",
    "time": "16:00",
-   "title": "눈 친구가 거꾸로"
-  },
-  {
-   "date": "2027-01-02",
-   "time": "08:00",
-   "title": "쉿, 다 자"
+   "title": "깨비의 눈 친구가 거꾸로 | Kkaebi's Upside-Down Snow Buddy"
   },
   {
    "date": "2027-01-02",
    "time": "16:00",
-   "title": "얼음판 위의 긴 다리"
-  },
-  {
-   "date": "2027-01-03",
-   "time": "08:00",
-   "title": "여기서 자도 돼?"
+   "title": "라니, 얼음판 위의 긴 다리 | Rani's Long Legs on Ice"
   },
   {
    "date": "2027-01-03",
    "time": "16:00",
-   "title": "내 자리만 맑음!"
-  },
-  {
-   "date": "2027-01-04",
-   "time": "08:00",
-   "title": "성큼… 쑥"
+   "title": "깨비 자리만 맑음! | Kkaebi's Own Sunny Spot"
   },
   {
    "date": "2027-01-04",
    "time": "16:00",
-   "title": "반짝이는 가시"
-  },
-  {
-   "date": "2027-01-05",
-   "time": "08:00",
-   "title": "잘 곳 나와라, 뚝딱!"
+   "title": "송이의 반짝이는 가시 | Songi's Sparkly Spikes"
   },
   {
    "date": "2027-01-05",
    "time": "16:00",
-   "title": "볼 난로"
-  },
-  {
-   "date": "2027-01-06",
-   "time": "08:00",
-   "title": "가만있어 봐"
+   "title": "도톨의 볼 난로 | Dotol's Cheek Heater"
   },
   {
    "date": "2027-01-06",
    "time": "16:00",
-   "title": "하이파이브는 천천히"
-  },
-  {
-   "date": "2027-01-07",
-   "time": "08:00",
-   "title": "눈 이불"
+   "title": "롱롱과 하이파이브는 천천히 | Slooow High Five with Longlong"
   },
   {
    "date": "2027-01-07",
    "time": "16:00",
-   "title": "눈 떼면 떨어진다"
-  },
-  {
-   "date": "2027-01-08",
-   "time": "08:00",
-   "title": "어쩌다 여기까지?"
+   "title": "깨비가 눈 떼면 떨어진다 | Don't Look Away, Kkaebi"
   },
   {
    "date": "2027-01-08",
    "time": "16:00",
-   "title": "윗집이 너무 조용하다"
+   "title": "송이의 윗집이 너무 조용하다 | Songi's Upstairs Is Too Quiet"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "16:00",
+   "title": "라니, 여기서 자도 돼? | Can Rani Sleep Here?"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "16:00",
+   "title": "송이: 가만있어 봐 | Songi: Hold Still!"
+  },
+  {
+   "date": "2027-01-11",
+   "time": "16:00",
+   "title": "깨비야, 잘 곳 나와라 뚝딱! | Kkaebi, One House, Please!"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "16:00",
+   "title": "참새 막내만 한 박자 늦어 | Little Sparrow Shakes Late"
+  },
+  {
+   "date": "2027-01-13",
+   "time": "16:00",
+   "title": "라니, 어쩌다 여기까지? | Rani, How Did You Get Up Here?"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "16:00",
+   "title": "롱롱이 하품 한 번 했을 뿐인데 | Longlong's One Little Yawn"
+  },
+  {
+   "date": "2027-01-15",
+   "time": "16:00",
+   "title": "깍깍의 착지는 완벽했다 | Kkakkak's Perfect Landing"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "16:00",
+   "title": "라니야 쉿, 다 자 | Shh, Rani, Everyone's Asleep"
+  },
+  {
+   "date": "2027-01-17",
+   "time": "16:00",
+   "title": "깨비가 따뜻하게 해 달랬더니 | Kkaebi: Warm Me Up, Ttukttak!"
+  },
+  {
+   "date": "2027-01-18",
+   "time": "16:00",
+   "title": "도톨의 꼬리 이불이 날아갔다 | Dotol's Tail Is a Kite"
+  },
+  {
+   "date": "2027-01-19",
+   "time": "16:00",
+   "title": "롱롱이 따뜻해 보였는데 | Longlong Looked So Warm"
+  },
+  {
+   "date": "2027-01-20",
+   "time": "16:00",
+   "title": "라니가 성큼… 쑥 | Rani: Stride… FWOOMP"
+  },
+  {
+   "date": "2027-01-21",
+   "time": "16:00",
+   "title": "도톨, 누가 더 빵빵해? | Dotol, Who's Puffier?"
+  },
+  {
+   "date": "2027-01-22",
+   "time": "16:00",
+   "title": "롱롱의 눈 이불 | Longlong's Snow Blanket"
   }
  ]
 }
